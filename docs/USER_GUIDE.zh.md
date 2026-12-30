@@ -6,7 +6,7 @@
 
 支持的 Harness 版本：`0.1.7-rc.1`–`0.1.7-rc.2`、`0.2.0-rc.1`–`0.2.0-rc.2`、`0.2.1-rc.2`–`0.2.1-rc.5`，`0.2.2-rc.1`–`0.2.2-rc.5`，以及 `0.3.0-rc.1`。不支持 alpha 版本；npm 持续变化的 dist-tag 不是支持承诺。
 
-[manifest](../package.json) 声明的 DSH peer 范围为 `^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1`，Cordis 为 `^4.0.4`，React 为 `^18.2.0 || ^19.0.0`（Harness 0.3 客户端使用 React 19，旧版本线使用 React 18）。开发基线是 Harness `0.3.0-rc.1` / Cordis `4.2.0`。Harness `0.3.0-rc.1` 自身需要 Node.js `^24.22.3 || >=26.13.1`；插件自身的下限仍为 Node.js 24。证据和验证边界见[兼容性评估](dsh-v0.3.0-rc.1-compatibility-analysis.md)。
+[manifest](../package.json) 声明的 DSH peer 范围为 `^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || 0.4.0-rc.2`，Cordis 为 `^4.0.4`，React 为 `^18.2.0 || ^19.0.0`（Harness 0.3 客户端使用 React 19，旧版本线使用 React 18）。开发基线是 Harness `0.3.0-rc.1` / Cordis `4.2.0`。Harness `0.3.0-rc.1` 自身需要 Node.js `^24.22.3 || >=26.13.1`；插件自身的下限仍为 Node.js 24。证据和验证边界见[兼容性评估](dsh-v0.3.0-rc.1-compatibility-analysis.md)。
 
 ## 安装与更新
 

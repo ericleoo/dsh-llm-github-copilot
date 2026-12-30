@@ -6,7 +6,7 @@
 
 Supported Harness releases: `0.1.7-rc.1`–`0.1.7-rc.2`, `0.2.0-rc.1`–`0.2.0-rc.2`, `0.2.1-rc.2`–`0.2.1-rc.5`, `0.2.2-rc.1`–`0.2.2-rc.5`, and `0.3.0-rc.1`. Alpha releases are not supported; npm's moving dist-tags are not a support guarantee.
 
-The [manifest](../package.json) declares DSH peers as `^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1`, Cordis as `^4.0.4`, and React as `^18.2.0 || ^19.0.0` (Harness 0.3 clients use React 19; older lines use React 18). The development baseline is Harness `0.3.0-rc.1` / Cordis `4.2.0`. Harness `0.3.0-rc.1` itself requires Node.js `^24.22.3 || >=26.13.1`; the plugin's own floor stays at Node.js 24. See the [compatibility assessment](dsh-v0.3.0-rc.1-compatibility-analysis.md) for evidence and validation limits.
+The [manifest](../package.json) declares DSH peers as `^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || 0.4.0-rc.2`, Cordis as `^4.0.4`, and React as `^18.2.0 || ^19.0.0` (Harness 0.3 clients use React 19; older lines use React 18). The development baseline is Harness `0.3.0-rc.1` / Cordis `4.2.0`. Harness `0.3.0-rc.1` itself requires Node.js `^24.22.3 || >=26.13.1`; the plugin's own floor stays at Node.js 24. See the [compatibility assessment](dsh-v0.3.0-rc.1-compatibility-analysis.md) for evidence and validation limits.
 
 ## Installation and updates
 
